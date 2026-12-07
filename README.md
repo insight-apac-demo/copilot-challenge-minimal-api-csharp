@@ -43,8 +43,19 @@ For this exercise we will be adding a new endpoint to handle a simple GET reques
 
 You can now run the application and then test it with curl.
 
-1. Run the spring app: `dotnet run --project ./MinimalAPI/MinimalAPI.csproj`
-2. Test with curl: `curl -v "http://localhost:5163/"`
+1. Run the app: `dotnet run --project ./MinimalAPI/MinimalAPI.csproj`
+2. In a second terminal, test with curl:
+
+   ```sh
+   # Mac / Linux
+   curl -v "http://localhost:5163/"
+   ```
+
+   ```powershell
+   # Windows (use curl.exe, because "curl" in Windows PowerShell is an alias for Invoke-WebRequest)
+   curl.exe -v "http://localhost:5163/"
+   ```
+
 3. If you are using GitHub `Codespaces`, replace localhost:5163 with actual `Codespaces` url.
 
 ### Exercise 2: Write a Hello GET Request
@@ -67,8 +78,19 @@ For this exercise we will be adding a new endpoint to handle a simple GET reques
 
 You can now run the application and then test it with curl.
 
-1. Run the spring app: `dotnet run --project ./MinimalAPI/MinimalAPI.csproj`
-2. Test with curl: `curl -v "http://localhost:5163/hello?key=world"`
+1. Run the app: `dotnet run --project ./MinimalAPI/MinimalAPI.csproj`
+2. In a second terminal, test with curl:
+
+   ```sh
+   # Mac / Linux
+   curl -v "http://localhost:5163/hello?key=world"
+   ```
+
+   ```powershell
+   # Windows (use curl.exe, because "curl" in Windows PowerShell is an alias for Invoke-WebRequest)
+   curl.exe -v "http://localhost:5163/hello?key=world"
+   ```
+
 3. If you are using GitHub `Codespaces`, replace localhost:5163 with actual `Codespaces` url.
 
 ### Exercise 3: Write a Test Case
